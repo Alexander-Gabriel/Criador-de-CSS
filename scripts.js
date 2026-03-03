@@ -16,7 +16,7 @@ async function gerarCodigo() {
             headers: {
                 "Content-Type": "application/json",
                 // Corrigido: Removido o "_" e ajustada a string
-                "Authorization": "Bearer gsk_" // pegue seu codigo no site do API KEYS e coloque aqui 
+                "Authorization": "Bearer gsk_" // pegue seu codigo no site do API KEYS e coloque aqui git push -u origin maingit push -u origin main
             },
             body: JSON.stringify({
                 model: "llama-3.3-70b-versatile",
