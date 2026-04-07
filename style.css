@@ -70,10 +70,13 @@ button {
     padding: 16px;
     font-size: 14px;
     color: #34d399;
-    line-height: 2;
+    line-height: 1.5; /* Ajustei de 2 para 1.5 para ficar mais natural */
     overflow: auto;
+    width: 100%;       /* Adicionado */
+    max-width: 640px;  /* Adicionado */
+    white-space: pre-wrap; /* Mantém as quebras de linha que a IA enviar */
+    min-height: 50px;  /* Garante que o bloco apareça mesmo vazio */
 }
-
 
 
 .resultado-codigo {

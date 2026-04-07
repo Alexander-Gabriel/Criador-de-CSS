@@ -16,7 +16,7 @@ async function gerarCodigo() {
             headers: {
                 "Content-Type": "application/json",
                 // Corrigido: Removido o "_" e ajustada a string
-                "Authorization": "Bearer gsk_" // pegue seu codigo no site do API KEYS e coloque aqui git push -u origin maingit push -u origin main
+                "Authorization": "" // pegue seu codigo no site do API KEYS e coloque aqui git push -u origin maingit push -u origin main
             },
             body: JSON.stringify({
                 model: "llama-3.3-70b-versatile",
@@ -42,6 +42,12 @@ async function gerarCodigo() {
         }
 
         let resultado = dados.choices[0].message.content;
+
+        let blocoCodigo = document.querySelector(".bloco-codigo");
+blocoCodigo.innerText = resultado;
+
+
+
 
         // Se você tiver um elemento de texto para mostrar o código, use:
         // document.querySelector(".bloco-codigo").innerText = resultado;
